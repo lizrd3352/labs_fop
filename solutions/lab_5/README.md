@@ -52,7 +52,7 @@ python -m course_tracker
 Для запуска автоматических тестов используйте:
 
 ```bash
-pytest
+pytnon -m pytest
 ```
 
 ## Хранение данных
