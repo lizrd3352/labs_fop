@@ -1,0 +1,35 @@
+{
+    "students": [
+        {
+            "student_id": "S001",
+            "full_name": "Иван Иванов",
+            "group": "ПИ-101",
+            "registration_date": "2026-12-06",
+            "is_active": true
+        }
+    ],
+    "labs": [
+        {
+            "lab_id": "L001",
+            "title": "Основы Python",
+            "description": "Первая лабораторная работа",
+            "max_score": 100,
+            "deadline": "2026-12-06",
+            "tags": [
+                "Основы",
+                "Python"
+            ]
+        }
+    ],
+    "submissions": [
+        {
+            "student_id": "S001",
+            "lab_id": "L001",
+            "attempt": 1,
+            "score": 85,
+            "submitted_at": "2026-12-06T13:59:19.658168",
+            "comment": "Первая попытка",
+            "status": "submitted"
+        }
+    ]
+}
